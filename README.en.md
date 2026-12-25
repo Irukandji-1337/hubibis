@@ -4,7 +4,7 @@
 
 \*\* This tool was created with the help and guidance of Claude.
 
-\*\*\* This tool was originally called HUGHUB. I hadn't checked whether that name was already taken, and it turned out to be taken several times. So it's now called **Hubibis**. The repository address (`github.com/Irukandji-1337/hughub`) stayed the same.
+The repository has been renamed to `hubibis` as well, and the old address `github.com/Irukandji-1337/hughub` redirects here automatically.
 
 **Unofficial key remapper for Hagibis 1102AG USB-C hubs** – the software your hub never shipped with.
 
@@ -14,7 +14,7 @@
 
 🇩🇪 [Deutsche Anleitung](README.de.md)
 
-![Settings window](docs/screenshot_eng.png)
+![Settings window](docs/Hubibis%20%E2%80%93%20Settings%201.0.4.png)
 
 ## Features
 
@@ -24,6 +24,8 @@
 - **Knob modes** – switch the knob between *volume* and a second mode: seek in videos (YouTube & co.), skip tracks or scroll. In the second mode, pressing the knob can pause/play your video.
 - **Starts with Windows** if you want, and runs quietly in the system tray.
 - **German and English**, picked automatically from your Windows language.
+- **Profiles** – save up to 99 complete key layouts, name them and switch at any time: in the settings window, via the tray icon or with a key.
+- **Automatic updates** – Hubibis checks GitHub daily for a new version and updates itself once you agree.
 
 The bottom-left key (lighting) is handled inside the hub itself and never reaches the PC, so it can't be remapped.
 
@@ -41,6 +43,24 @@ The bottom-left key (lighting) is handled inside the hub itself and never reache
 - **Smart App Control: “Part of this app has been blocked”** – Smart App Control blocks unsigned apps completely, without a *Run anyway* button. You have two options:
   - **Run Hubibis from source** (see *Run from source* below). AutoHotkey itself is signed, so this usually works with Smart App Control switched on.
   - **Switch Smart App Control off**: *Windows Security → App & browser control → Smart App Control settings → Off*. Since the April 2026 Windows update you can switch it back on there at any time. On older Windows versions, turning it back on requires resetting Windows – in that case, prefer running from source.
+
+## Profiles
+
+A profile holds the complete key layout: every key with its single and double press, plus the knob settings. Double-press time, language, autostart and update checks are shared by all profiles.
+
+- **On first start**, your existing layout automatically becomes the profile *Default*.
+- **New** creates a profile as a copy of the current one. Then remap the keys as usual and click *Save*.
+- **Rename** and **Delete** apply to the currently selected profile. The last remaining profile cannot be deleted.
+- **Switch** via the selection at the top of the settings window, via the tray icon (right-click → *Profile*) or with the action *Next profile*, which you can put on any key. Hubibis briefly shows the profile name when switching.
+- Up to **99 profiles**, names up to 40 characters.
+
+## Updates
+
+With *Check for updates automatically* ticked, Hubibis asks GitHub at most once a day whether a newer version exists. You can also check manually at any time via the tray icon → *Check for updates*.
+
+If there is a new version, a window offers three choices: *Update now*, *Later* or *Skip this version*. **Nothing is downloaded without your consent.** When updating, Hubibis downloads `hubibis.exe` from the latest release, checks it against the SHA-256 checksum GitHub publishes for every file, replaces its own program file and restarts. If the checksum doesn't match, the update is cancelled and your version stays unchanged.
+
+Only the public release information is fetched from GitHub; no data about you or your settings is sent. If `hubibis.exe` sits in a folder without write access (e.g. *Program Files*), Hubibis needs administrator rights to update.
 
 Some antivirus programs also flag AutoHotkey-based tools because they intercept key presses. That is a known false positive; the full source code is in this repository.
 
@@ -77,7 +97,7 @@ If you can't find the tray icon: Windows 11 hides new icons behind the ^ arrow. 
 
 1. Open the settings, untick *Start automatically with Windows*, set the top-left key back to *Original function* and click *Save*.
 2. Exit Hubibis via the tray icon (right-click → *Exit*).
-3. Delete `hubibis.exe` and the folder `%AppData%\Hubibis`.
+3. Delete `hubibis.exe` and the folder `%AppData%\Hubibis`, which holds all profiles and settings.
 
 ## Run from source
 
