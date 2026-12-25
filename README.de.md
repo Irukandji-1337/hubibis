@@ -14,7 +14,7 @@ Das Repository heißt jetzt ebenfalls `hubibis`, und die alte Adresse `github.co
 
 🇬🇧 [English version](README.md)
 
-![Einstellungsfenster](docs/screenshot.png)
+![Settings window](docs/Hubibis%20%E2%80%93%20Einstellungen%201.0.4.png)
 
 ## Funktionen
 
