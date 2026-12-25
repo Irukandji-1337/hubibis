@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.0.4 – 2026-12-25
+
+- New: **profiles** – up to 99 named key layouts, switchable in the settings window, via the tray menu or with the new action *Next profile*. Your existing layout becomes the profile *Default*.
+- New: **update check** – Hubibis checks GitHub daily (or on demand via the tray menu) and, after asking, downloads the new `hubibis.exe`, verifies its SHA-256 checksum, replaces itself and restarts. Can be turned off in the settings.
+- New *Record…* button for “Send key combination”: click it and press any key or combination. Now also works with Space, Enter, Tab, Esc, Backspace, Win combinations, Print Screen and media keys. The separate “plus Windows key” checkbox is gone – just hold Win while recording.
+
 ## 1.0.3 – 2026-10-23
 
 - Fixed: after autostart with administrator rights, the tray icon could be missing. Hubibis now waits for the taskbar and re-creates its icon.
